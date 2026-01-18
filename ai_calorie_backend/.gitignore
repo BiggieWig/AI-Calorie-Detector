@@ -1,0 +1,32 @@
+# --- Security ---
+.env
+
+# --- Python & Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+*.pot
+*.pyc
+
+# --- Database (Don't upload local DB) ---
+db.sqlite3
+db.sqlite3-journal
+
+# --- User Media (Don't upload test photos) ---
+media/
+# Keep the folder structure but ignore files inside
+!media/.gitkeep
+
+# --- Virtual Environment (Huge folder, never upload) ---
+venv/
+env/
+.venv/
+lib/
+include/
+bin/
+
+# --- IDE Settings (Personal preferences) ---
+.idea/
+.vscode/
+*.swp
